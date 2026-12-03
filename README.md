@@ -1,6 +1,6 @@
 # hi, i'm meghana 
 
-cse student from india.
+cse(ai&ml) student from india.
 
 currently:
 - building things
@@ -11,7 +11,7 @@ currently:
 
 ### things i've made
 
-**CleaRoute** · **Chatridge** · **ExpenseFlow** · **DataDock** · **StreamSentinel**
+**CleaRoute** · **Chatridge** · **SecureFL Guard** · **MindMate** 
 
 ---
 
