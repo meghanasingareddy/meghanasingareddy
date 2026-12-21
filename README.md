@@ -1,7 +1,7 @@
 
 <div >
 
-# hi, i'm meghana
+# hey, i'm meghana
 
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=FF69B4&width=650&lines=Curious+by+nature.+Building+by+choice.;Making+ideas+take+shape.;Code%2C+curiosity+%26+experimentation.;Learning+through+building.)](https://git.io/typing-svg)
